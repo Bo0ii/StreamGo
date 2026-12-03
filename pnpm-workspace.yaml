@@ -1,0 +1,4 @@
+allowBuilds:
+  electron: true
+  acrylic-vibrancy: true
+  electron-winstaller: true
